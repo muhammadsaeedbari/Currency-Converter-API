@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Currency Converter API</h1>
+    
+    <div class="tocenter">
+       
+        
+        <div class="masterbox">
+             
+            <div class="space">
+                <label for="rate" class="data">Enter Amount</label>
+                <input type="text" id="rate" placeholder="Enter Amount">
+            </div>
+
+                <div id="fromto" class="space">
+                    <label for="datadropdown" class="mylabel">From:</label>
+                    <select id="datadropdown">
+                        <option value="" disabled selected>Select Currency</option>
+                    </select> 
+
+                </div>
+            <div class="space">
+
+                
+                    <label for="datadropdown2" class="mylabel">To:</label>
+                    <select id="datadropdown2">
+                        <option value="" disabled selected>Select Currency</option>
+                    </select>       
+
+                
+
+            </div>
+
+            <div class="space">
+                <button onclick="getRate()">Convert</button>
+
+                <input type="text" id="amount" placeholder=" 0 " readonly >
+            </div>
+        </div>
+    </div>
+</body>
+<script src="app.js"></script>
+</html>
